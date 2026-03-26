@@ -1,0 +1,10 @@
+node_modules/  
+.venv/  
+__pycache__/  
+*.pkl  
+.env 
+ML/data/ 
+ML/processed_data.csv 
+ML/outputs/ 
+ML/processed_data.csv 
+ML/static/ 
